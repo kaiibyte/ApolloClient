@@ -13,8 +13,8 @@ jobs:
         with:
           gradle-version: 9.2.0
       - run: unzip -q apolloclient-project.zip -d proj
-      - run: cd proj/apolloclient && gradle build --no-daemon
+      - run: cd proj && gradle build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: apolloclient-jar
-          path: proj/apolloclient/build/libs/*.jar
+          path: proj/build/libs/*.jar
